@@ -1,0 +1,31 @@
+{
+  "services_url": "https://www.cynbit.in/services",
+  "services": {
+    "automation": {
+      "name": "AI and workflow automation",
+      "examples": ["document extraction scanned forms invoices purchase orders PDFs manual data entry copy retype spreadsheet", "voice assistant inbound calls triage handoff agents", "chatbot internal knowledge base policy manuals support questions retrieval documents"],
+      "question": "Which input could you share as a redacted example, and who checks the output today?"
+    },
+    "software": {
+      "name": "Custom software engineering",
+      "examples": ["web portal customer login self service dashboard inventory booking checkout", "mobile app Android iOS tracking deliveries drivers", "legacy ERP redesign screens employee onboarding frontend usability"],
+      "question": "Which user should complete which task in the first release, and what system holds the underlying records?"
+    },
+    "cloud": {
+      "name": "Cloud infrastructure",
+      "examples": ["cloud migration migrate on-premises servers database Azure AWS downtime replication", "cloud hosting infrastructure costs bill workloads capacity scaling cluster peak load", "backup disaster recovery availability restore production systems"],
+      "question": "What runs the workload today, and how much downtime or data loss could the business tolerate?"
+    },
+    "growth": {
+      "name": "Digital marketing and technical SEO",
+      "examples": ["local search SEO stores maps organic visibility location indexing pages", "performance advertising campaigns Google Ads Meta spend attribution leads", "landing pages conversion funnel form visits analytics"],
+      "question": "Which customer action counts as a conversion, and where can the team measure it today?"
+    }
+  },
+  "cases": [
+    {"name":"Sofiasa","route":"software","evidence":"ERP screens frontend usability employee onboarding redesign","url":"https://www.cynbit.in/case-studies/sofiasa-erp-modernization"},
+    {"name":"CarePlus Health","route":"cloud","evidence":"database migration migrate downtime replication availability AWS","url":"https://www.cynbit.in/case-studies/healthcare-cloud-migration"},
+    {"name":"TrendMart","route":"growth","evidence":"local search stores visibility location SEO organic","url":"https://www.cynbit.in/case-studies/retail-seo-growth"},
+    {"name":"Marketing Addict","route":"growth","evidence":"Google Meta advertising campaigns spend attribution analytics","url":"https://www.cynbit.in/case-studies/marketing-addict-ai-optimization"}
+  ]
+}
